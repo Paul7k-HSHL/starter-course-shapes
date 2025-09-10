@@ -5,4 +5,6 @@ set(CMAKE_CXX_STANDARD 23)
 
 add_executable(starter_course_shapes
         main.cpp
+        src/Util.h
+        src/console-canvas/ConsoleCanvas.h
 )
