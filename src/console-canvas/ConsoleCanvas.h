@@ -49,6 +49,8 @@ public:
         _canvas = std::vector<char>(_size.x * _size.y, ' ');
     }
 
+    int2 getSize(){ return _size; }
+
     void clear() {
         const int buffer_size = _size.x * _size.y;
         _canvas.clear();
@@ -68,7 +70,7 @@ public:
             std::string line = "";
             for (int x = 0; x < _size.x; x++) {
                 line += _canvas[unwrap_unsafe(int2(x,y))];
-                line += ' ';
+                line += "-";
             }
             std::cout << line << std::endl;
         }
